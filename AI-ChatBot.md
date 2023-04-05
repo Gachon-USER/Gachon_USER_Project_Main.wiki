@@ -70,7 +70,7 @@ SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도�
 
 - 모델 결과 예시 :
 
-![Untitled](%E1%84%8B%E1%85%B3%E1%86%B7%E1%84%89%E1%85%A5%E1%86%BC%20%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B5%E1%86%A8%E1%84%8B%E1%85%B3%E1%86%AF%20%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%8E%E1%85%A2%E1%86%BA%E1%84%87%E1%85%A9%E1%86%BA%20%E1%84%89%E1%85%B5%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%86%B7%20f6ea184c678f496baa8f7a82ebf97c32/Untitled.png)
+![Untitled](https://github.com/Gachon-USER/Project_Main/blob/main/Untitled.png)
 
 ## 엔티티(NER) 구별 모델 (KoChat/LSTM)
 

@@ -1,14 +1,5 @@
 # 데이터베이스 서버 구현 (데이터베이스 템플릿 정돈 (SQL Light))
 
-상태: 완료 🙌
-엔지니어: 태환 박, 혹
-우선순위: 우선수위1 🔥
-유형: 작업 🔨
-작성일시: 2022년 12월 4일 오후 2:50
-작업: https://www.notion.so/Java-Spring-API-a96a1dd5465b4a5faf59faf82bc5e0ce
-제품 관리자: 태환 박, 혹
-타임라인: 2022년 9월 11일 → 2022년 10월 2일
-
 # Overview
 
 ## Problem statement

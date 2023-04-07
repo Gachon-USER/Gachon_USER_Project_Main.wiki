@@ -70,7 +70,7 @@ SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도�
 
 - 모델 결과 예시 :
 
-![Untitled](https://github.com/Gachon-USER/Project_Main/blob/main/Untitled.png)
+![Untitled](https://github.com/Gachon-USER/Project_Main/blob/main/img_data/Untitled.png)
 
 ## 엔티티(NER) 구별 모델 (KoChat/LSTM)
 

@@ -30,9 +30,9 @@
 
 ![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/Untitled%20(3).png)
 
-![Untitled](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/Untitled%202.png)
+![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/Untitled%20(4).png)
 
-![Untitled](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/Untitled%203.png)
+![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/Untitled%20(5).png)
 
 ## Future work
 
@@ -59,9 +59,9 @@ References: [https://chobikim.tistory.com/8](https://chobikim.tistory.com/8)
 
 +추가로 사용자와 레시피 list 데이터베이스 제작
 
-[list_recipe_user_info.sql](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/list_recipe_user_info.sql)
+[list_recipe_user_info.sql](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/list_recipe_user_info.sql)
 
-[list_recipe_list0.sql](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/list_recipe_list0.sql)
+
 
 관련 sql 파일은 다음과 같음
 
@@ -70,6 +70,6 @@ References: [https://chobikim.tistory.com/8](https://chobikim.tistory.com/8)
 1. sqLite에서 mySQL의 변경, 그에 따라서 코드 새로 작성
 2. 새로운 table 작성 및 기초 table의 구현, 추천시스템을 고려해서 그에 따른 column 작성
     
-    [recommend_system_ex.zip](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/recommend_system_ex.zip)
+    [recommend_system_ex.zip](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/recommend_system_ex.zip)
     
-    [add user.zip](%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%20(%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%87%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3%20%E1%84%90%E1%85%A6%E1%86%B7%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BA%20%E1%84%8C%E1%85%A5%203d205bcf60d5404093b0dad50ebdb44c/add_user.zip)
+    [add user.zip](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/add%20user.zip)

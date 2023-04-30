@@ -2,12 +2,12 @@
 
 로그인 화면.
 
-![login](https://user-images.githubusercontent.com/93314745/230072059-a83b6e3c-f121-4fef-94db-be172a84b616.png)
+![image](https://user-images.githubusercontent.com/93314745/235335014-c3d86531-bc62-4f1e-9a78-a5bc6382394e.png)
  아이디와 비밀번호를 입력. 로그인을 하거나 비밀번호를 분실했다면 비밀번호를 찾는 페이지로 이동하고, 신규 회원이라면 회원가입을 하도록 넘어감
 
 ## Sign Up Page
 
-![signup](https://user-images.githubusercontent.com/93314745/230072109-cdcb03e0-a197-45b9-a971-f9caf3d25bd8.png)
+![image](https://user-images.githubusercontent.com/93314745/235335032-b45ae3c7-5d61-4ab2-b8bc-b3046b57adec.png)
 아이디를 입력받고 중복확인을 하고, 닉네임을 입력 받는다. 비밀번호를 입력받고, 두 비밀번호가 같은지 확인한다. 비밀번호 분실시 재설정을 위해 질문을 받고, 추천을 위해 추가적인 조사를 수행할 수 있도록 버튼을 만들고, 필요 없다면 그냥 넘어가도록 한다
 
 ## Password Reset Page

@@ -31,7 +31,8 @@
 
 ## 소프트웨어 구성도
 
-여기에 지난 발표때 사용한 ppt자료 첨부
+<img width="974" alt="스크린샷 2023-05-14 오후 5 48 54" src="https://github.com/Gachon-USER/Project_Main/assets/97214215/fe53ca2f-b814-4e43-8fd5-3bc4b1f5df6e">
+
 
 ## ERD 구성도
 
@@ -53,7 +54,8 @@ DB에서 entity들의 관계보여주는 uml이나 시각자료를 첨부 할 �
 
 ### 구현한 flask 챗봇서버와의 통신
 
-T.B.U(
+<img width="977" alt="스크린샷 2023-05-14 오후 5 48 05" src="https://github.com/Gachon-USER/Project_Main/assets/97214215/3abf57ba-c311-4fba-b3c8-9d48620f0a26">
+
 
 ## 기능 구현(API 작성) 예시
 

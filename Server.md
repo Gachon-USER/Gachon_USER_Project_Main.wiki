@@ -1,7 +1,7 @@
 # java spring api doc
 
 상태: 할 일
-작성일시: 2023년 4월 5일 오후 2:35
+작성일시: 2023년 5월 14일
 
 # Spring- Server
 
@@ -26,6 +26,7 @@
 - gradle Version : gradle-6.9
 - DataBase:
     - version: MySQL 8.0.28
+    - Amazon RDS
 - 프레임워크: SpringBoot
 - Tool: IntelliJ(코드 작성 IDE), PostMan(API 테스트)
 
@@ -50,7 +51,6 @@ DB에서 entity들의 관계보여주는 uml이나 시각자료를 첨부 할 �
 - flask 챗봇 서버와의 통신
     - flask서버와 통신을해 intent를 flask서버로 전달
     - flask 서버에서 분류해준 response를 다시 app으로 전달
-    - 여기에 설명을 도울 사진 추가예정
 
 ### 구현한 flask 챗봇서버와의 통신
 

@@ -6,7 +6,9 @@
 
 (해당 모델 학습 관련 내용은 ChatBot 페이지 확인)
 
-- ChatBot Document Page : <a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot Page</a>
+- ChatBot Document Page : 
+
+ChatBot : <a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot Page</a>
 
 - API 제작시 사용한 프레임 워크 : Python Flask 기반의 Flask restx 를 활용
 

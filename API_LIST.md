@@ -29,10 +29,10 @@ Python Flask 기반의 Flask restx 를 활용하여 음성인식 chatbot_api를 
 
 ```json
 {
-            'intent':intent_result(명령어 의도분류 결과),
-            'entity':entity_result(명령어 엔티티 분류 결과),
-            'append':entity_num(명령어 엔티티 분류 결과에 따른 제어용 변수),
-            'text':text(명령어 임베딩 결과)
+            "intent":"intent_result(명령어 의도분류 결과)",
+            "entity":"entity_result(명령어 엔티티 분류 결과)",
+            "append":"entity_num(명령어 엔티티 분류 결과에 따른 제어용 변수)",
+            "text":"text(명령어 임베딩 결과)"
 }
 ```
 

@@ -1,7 +1,5 @@
 # Gachon_USER
 
----
-
 ![Untitled](https://github.com/Gachon-USER/Project_Main/blob/main/img_data/main_0.png)
 
 가천대 AI 소프트웨어 학과 졸업작품 프로젝트 인 USER 프로젝트 위키 페이지 입니다.

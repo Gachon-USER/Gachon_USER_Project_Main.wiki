@@ -61,6 +61,8 @@ FastText 임베딩 모델을 사용하여 처리하며,
 
 - 인텐트 구별모델의 경우 SKTBrain/KoBERT 사용을 위해 별도의 문장 임베딩 모델을 사용함.
 
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/fasttxt.png)
+
 ## 명령어 의도분류 모델 (SKTBrain/KoBERT)
 
 > SKTBrain/KoBERT : [https://github.com/SKTBrain/KoBERT#naver-sentiment-analysis](https://github.com/SKTBrain/KoBERT#naver-sentiment-analysis)
@@ -69,8 +71,6 @@ FastText 임베딩 모델을 사용하여 처리하며,
 SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도분류 데이터셋을 학습하여 사용자 명령어 의도분류가 가능한 모델을 학습 및 사용하였습니다.
 
 - 모델 결과 예시 :
-
-![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/fasttxt.png)
 
 ## 엔티티(NER) 구별 모델 (KoChat/LSTM)
 

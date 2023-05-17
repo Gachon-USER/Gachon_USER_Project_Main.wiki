@@ -6,9 +6,14 @@
 
 (해당 모델 학습 관련 내용은 ChatBot 페이지 확인)
 
-<a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot Page</a>
+- ChatBot Document Page : <a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot Page</a>
 
-Python Flask 기반의 Flask restx 를 활용하여 음성인식 chatbot_api를 제작.
+- API 제작시 사용한 프레임 워크 : Python Flask 기반의 Flask restx 를 활용
+
+Flask : <a href="https://flask.palletsprojects.com/en/2.3.x/"> Flask </a>
+
+Flask-RESTX : <a href="https://flask-restx.readthedocs.io/en/latest/"> Flask-RESTX </a>
+
 
 - API 사용시 클라이언트로부터 입력받는 내용 (http/body)
 

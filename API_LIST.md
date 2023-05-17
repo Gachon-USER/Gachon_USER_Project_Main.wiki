@@ -3,7 +3,10 @@
 ## 음성 인식 챗봇 API 구현.
 
 자체 학습한 명령어 임베딩 및 인텐트, 엔티티 구별 모델에 대한 API 구현
-(해당 모델 학습 관련 내용은 Chat)
+
+(해당 모델 학습 관련 내용은 ChatBot 페이지 확인)
+
+<a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot Page</a>
 
 Python Flask 기반의 Flask restx 를 활용하여 음성인식 chatbot_api를 제작.
 

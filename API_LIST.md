@@ -14,10 +14,6 @@ Python Flask 기반의 Flask restx 를 활용하여 음성인식 chatbot_api를 
 {"chatString":"사용자 명령어 stt 결과"}
 ```
 
-```json
-{"chatString":"사용자 명령어 stt 결과"}
-```
-
 이때 chatString 내용을 각각 KoBERT 모델, 및 임베딩 → 엔티티 모델에 입력하여 모델 예측 결과를 도출
 
 - API 에서 클라이언트로 보내는 return 값

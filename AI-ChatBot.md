@@ -71,11 +71,13 @@ FastText 임베딩 모델을 사용하여 처리하며,
 SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도분류 데이터셋을 학습하여 사용자 명령어 의도분류가 가능한 모델을 학습 및 사용하였습니다.
 
 - 모델 결과 예시 :
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/next_result.png)
 
 ## 엔티티(NER) 구별 모델 (KoChat/LSTM)
 
 > KoChat/LSTM : [https://github.com/hyunwoongko/kochat/blob/master/kochat/model/entity/lstm.py](https://github.com/hyunwoongko/kochat/blob/master/kochat/model/entity/lstm.py)
 > 
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/fasttxt.png)
 
 KoChat 프로젝트의 LSTM 모델에 자체 제작한 명령어 엔티티(NER) 데이터셋을 학습하여 사용자의 명령어 문장별로 NER(개체명 인식) 태깅을 분류가능한 LSTM 모델을 학습 및 사용하였습니다.
 

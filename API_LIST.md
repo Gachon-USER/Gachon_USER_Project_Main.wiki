@@ -29,12 +29,19 @@ Python Flask 기반의 Flask restx 를 활용하여 음성인식 chatbot_api를 
 
 ```json
 {
-            'chatString':chatString (클라이언트에서 요청한 명렁어 스트링),
             'intent':intent_result(명령어 의도분류 결과),
             'entity':entity_result(명령어 엔티티 분류 결과),
+            'append':entity_num(명령어 엔티티 분류 결과에 따른 제어용 변수),
             'text':text(명령어 임베딩 결과)
 }
 ```
+
+- API 요청 return 예시 :
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/timer_result.png)
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/next_result.png)
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/before_result.png)
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/repeat_result.png)
 
 ## 추천 시스템 API 구현.
 

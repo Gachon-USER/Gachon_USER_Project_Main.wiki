@@ -1,6 +1,11 @@
+# USER application GUI
+
+front-end : xml파일 이용하여 요소들 배치. Java이용하여 logic구현
+
+
 ## Log In Page
 
-로그인 화면.
+로그인 화면
 
 ![image](https://user-images.githubusercontent.com/93314745/235335014-c3d86531-bc62-4f1e-9a78-a5bc6382394e.png)
  아이디와 비밀번호를 입력. 로그인을 하거나 비밀번호를 분실했다면 비밀번호를 찾는 페이지로 이동하고, 신규 회원이라면 회원가입을 하도록 넘어감

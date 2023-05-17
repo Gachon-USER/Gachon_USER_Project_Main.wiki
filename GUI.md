@@ -1,6 +1,6 @@
 # USER application GUI
 
-front-end : xml파일 이용하여 요소들 배치. Java이용하여 logic구현
+###front-end : xml파일 이용하여 요소들 배치. Java이용하여 logic구현
 
 
 ## Log In Page

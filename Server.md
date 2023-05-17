@@ -1,8 +1,3 @@
-# java spring api doc
-
-상태: 할 일
-작성일시: 2023년 5월 14일
-
 # Spring- Server
 
 ### 2022~23 가천대학교 소프트웨어학과 졸업작품
@@ -37,7 +32,7 @@
 
 ## ERD 구성도
 
-DB에서 entity들의 관계보여주는 uml이나 시각자료를 첨부 할 예정(회원 DB가 정립되면 update)
+https://github.com/Gachon-USER/Project_Main/wiki/DataBase
 
 ## 구현한 기능 목록
 

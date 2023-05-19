@@ -54,9 +54,9 @@ Flask-RESTX : <a href="https://flask-restx.readthedocs.io/en/latest/"> Flask-RES
 
 ## 추천 시스템 API 구현.
 
-태환님이 작성 및 제작하신 함수들을 API화.
+컨텐츠 베이스 및 협업 필터링 기반 필터링 함수들을 API화.
 
-현재 서비스중인 프로그램의 데이터베이스에서 현재 존재하는 레시피 데이터, 사용자 평점 데이터를 추출하여 이를 기반으로 유사도 테이블 형성 및 추천 리스트를 생성하는 함수들을 API 를 통해 접근 가능하도록 설계함.
+현재 서비스중인 프로그램의 데이터베이스에서 현재 존재하는 레시피 데이터, 사용자 평점 데이터를 추출하여 데이터셋화 하여 이를 기반으로 유사도 테이블 형성 및 추천 리스트를 생성하는 함수들을 API 를 통해 접근 가능하도록 설계함.
 
 음성인식과 동일한 Python Flask 기반의 Flask restx 를 활용하여 recommend_api를 제작.
 
@@ -65,6 +65,10 @@ Flask-RESTX : <a href="https://flask-restx.readthedocs.io/en/latest/"> Flask-RES
 ```json
 {"last_ID" : 0,"user_ID" : 3,"type" : 0,"num" : 5}
 ```
+
+예시 : 
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/recommand.png)
 
 last_ID : 사용자가 마지막으로 사용한 아이템에 대한 고유 ID값 → content 기반 추천 시스템에 사용.
 
@@ -83,3 +87,7 @@ num : 사용자가 요청하는 추천 리스트의 갯수.
             'num':request_num (사용자가 요청한 추천 리스트 갯수)
 }
 ```
+
+예시 : 
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/recommand_result.png)

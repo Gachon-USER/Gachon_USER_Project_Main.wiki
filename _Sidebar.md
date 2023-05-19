@@ -8,7 +8,7 @@
  </ul>
 <h5> Back End </h5>
  <ul>
-  <li><a href="https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot">ChatBot</a></li>
+  <li><a href="https://github.com/Gachon-USER/Gachon_USER_Project_Main/wiki/AI-ChatBot---Recommendation-System">ChatBot + Recommendation</a></li>
   <li><a href="https://github.com/Gachon-USER/Project_Main/wiki/Server">Server</a></li>
  </ul>
 <h5> Data Base </h5>

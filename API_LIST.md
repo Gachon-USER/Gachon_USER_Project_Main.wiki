@@ -82,9 +82,9 @@ num : 사용자가 요청하는 추천 리스트의 갯수.
 
 ```json
 {
-            'content_base':'content_result (content 기반 추천 ID 리스트 : int arr)',
-            'user_base':'user_result (collaborate_filtering 기반 추천 ID 리스트 : int arr)',
-            'num':'request_num (사용자가 요청한 추천 리스트 갯수)'
+            "content_base":"content_result (content 기반 추천 ID 리스트 : int arr)",
+            "user_base":"user_result (collaborate_filtering 기반 추천 ID 리스트 : int arr)",
+            "num":"request_num (사용자가 요청한 추천 리스트 갯수)"
 }
 ```
 

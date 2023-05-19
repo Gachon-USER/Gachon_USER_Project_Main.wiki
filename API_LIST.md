@@ -1,3 +1,81 @@
+# Java Spring API 구현
+
+## 로그인 및 회원가입 기능
+
+-메인화면(로그인 화면으로 구성)
+<img width="500" alt="로그인화면" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/d12d4ba5-eb48-4a24-9446-ef01b5c36295">
+
+-회원가입 
+<img width="500" alt="회원가입화면" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/41288754-6a68-49b3-9395-f0709dc95e39">
+
+1. 회원가입란에 정보를 입력하고 회원가입을 실시하면
+
+<img width="1063" alt="스크린샷 2023-05-14 오후 5 12 10" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/b22f502b-e53f-450c-a581-c665805d02a6">
+
+2.파이어베이스 Authentication에 등록이 되고
+
+<img width="775" alt="스크린샷 2023-05-14 오후 5 34 47" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/ae8308d9-2786-4a0b-a26d-5ab41f3261fb">
+
+3.안드로이드 app 에서 그 정보들을 JSON 형태로 서버단에 보낸다
+
+<img width="775" alt="스크린샷 2023-05-14 오후 5 34 47" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/ae8308d9-2786-4a0b-a26d-5ab41f3261fb">
+
+4. 서버에서는 그 정보를 받아 DB에 저장
+
+<img width="784" alt="스크린샷 2023-05-14 오후 5 37 13" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/4d9c2f18-1639-40ca-afa7-dde49abfed8e">
+
+5.DB에 저장됨
+
+<img width="734" alt="스크린샷 2023-05-14 오후 5 37 58" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/c5341cec-4903-4814-b07f-6b908b811c41">
+
+
+
+## 식재료 리스트 관리(Using jpa)
+
+### 1)Entity
+
+데이터 베이스 구조에 맞추어 3개의 레시피 데이터 엔티티를 구성함
+
+**-food list(전체 레시피를 구성하는 용도)**
+
+![Untitled](https://user-images.githubusercontent.com/97214215/231840012-06e2953e-7507-4b3c-a22f-c0b88f697593.png)
+
+
+-**recipe_ingredient(전체 레시피리스트에서 선택한 레시피의 재료정보를 가지고있는 엔티티)** 
+
+![Untitled 1](https://user-images.githubusercontent.com/97214215/231840565-20f56552-40fc-4af8-b011-e18291d6fbb8.png)
+
+
+
+id값,재료이름,재료의 양, 선택한 레시피의 id값을 담는 총 4개의 필드로 구성
+
+**-recipe_Cooking(전체 레시피리스트에서 선택한 레시피의 단계별 조리정보를 가지고있는 엔티티)** 
+
+![Untitled 2](https://user-images.githubusercontent.com/97214215/231840146-5a251238-f0e8-4b20-99c2-86b09fc48353.png)
+
+id값,해당조리단계에대한 설명,조리 단계 순서, 선택한 레시피의 id값을 담는 총 4개의 필드로 구성
+
+### 2) 쿼리 작성(Recipedetail을 예시로)
+
+- JPQL을 이용하여 id값을 입력 하면 해당하는 data들을 DB에서 retrieve 해줌
+    
+<img width="902" alt="%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-04-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3 06 04" src="https://user-images.githubusercontent.com/97214215/231841953-24bc7f48-fcfb-414c-acd7-061dfaa13b3e.png">
+
+## 사용자 레시피를 등록 기능
+
+어플리케이션에서 사용자가 레시피를 등록할 수 있도록 API개발 하였다
+
+![Untitled 4](https://user-images.githubusercontent.com/97214215/231841411-9b2bae14-76e6-4568-80c4-b6f4c96a419e.png)
+
+
+사용자가 위의 화면에서 레시피의 정보들을 입력하면 어플리케이션에서 json으로 변환된 정보들이 parameter로 Access Point [http://ec2-43-200-41-187.ap-northeast-2.compute.amazonaws.com:8080/](http://ec2-43-200-41-187.ap-northeast-2.compute.amazonaws.com:8080/)android/saveRecipe 로 post요청됨
+
+<img width="778" alt="%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-04-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9 07 12" src="https://user-images.githubusercontent.com/97214215/231841508-a70fcd94-1f98-49c7-a35a-dfcac283979a.png">
+
+api서버로 넘겨져온 recipe정보들은 jpa인터페이스를 이용하여 데이터 베이스에저장
+
+<img width="861" alt="%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-04-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9 08 51" src="https://user-images.githubusercontent.com/97214215/231841766-f4f20340-9af6-4679-8143-06cfcc79a5b4.png">
+
 # Python FLASK API
 
 ## 음성 인식 챗봇 API 구현.

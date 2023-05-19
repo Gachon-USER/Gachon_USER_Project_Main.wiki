@@ -110,8 +110,8 @@ KoChat 프로젝트에서 사용하는 데이터셋 처리 방식 및 학습모�
 
 관련 코드 :
 
-`
-def fit(self):
+
+    def fit(self):
         """
         training Matrix Factorization : Update matrix latent weight and bias
 
@@ -198,12 +198,31 @@ def fit(self):
         dp, dq = self.gradient(error, x, y)
         self._User_Latent[x, :] += self._learning_rate * dp
         self._Item_Latent[y, :] += self._learning_rate * dq
-`
 
-- 사용자의 명령어 문장에 대해 총 4가지 명령어 class 및 해당 명령어내 엔티티를 구별 가능하게 학습하였음.
 
 ## 컨텐츠 베이스 필터링 방식 :
 
-직접 구성한 레시피 조작 명령어 데이터셋을 통해 모델학습을 진행. 
+제공하는 컨텐츠를 내의 정보를 CountVectorizer를 사용해 벡터형태로 변환후 이 벡터값들간의 유사도를 분석한 cosine_similarity 테이블을 통해 특정 컨텐츠에 대한 추천 리스트를 생성.
 
-- 사용자의 명령어 문장에 대해 총 4가지 명령어 class 및 해당 명령어내 엔티티를 구별 가능하게 학습하였음.
+관련 코드 :
+```
+   from sklearn.feature_extraction.text import CountVectorizer
+   stopwords=['으로', '가', '을', '를', '에', '로', '에게', '또한', ',', '.']
+
+   count = CountVectorizer(stop_words=stopwords)
+   count_matrix = count.fit_transform(df_new2['soup'])
+
+   """다른 cosine_similarity를 구해준다, 이것은 category 에 대한 matrix"""
+   cosine_sim2 = cosine_similarity(count_matrix, count_matrix)
+
+   df_new1 = df_new1.reset_index()
+   indices_c = pd.Series(df_new1.index, index=df_new1['레시피id'])
+```
+
+## 추천 시스템 접근 :
+
+각 협업 필터링 및 컨텐츠 베이스 필터링 기법을 통한 추천 아이템 리스트에 접근하기 위해 Python Flask 및 Flask-RESTX 를 활용한 API 형태로 접근 및 사용.
+
+예시 :
+
+

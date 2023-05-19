@@ -68,6 +68,8 @@ FastText 임베딩 모델을 사용하여 처리하며,
 > SKTBrain/KoBERT : [https://github.com/SKTBrain/KoBERT#naver-sentiment-analysis](https://github.com/SKTBrain/KoBERT#naver-sentiment-analysis)
 > 
 
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/bert.png)
+
 SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도분류 데이터셋을 학습하여 사용자 명령어 의도분류가 가능한 모델을 학습 및 사용하였습니다.
 
 - 모델 결과 예시 :
@@ -78,6 +80,8 @@ SKTBrain에서 제공하는 KoBERT 모델에 자체 제작한 명령어 의도�
 
 > KoChat/LSTM : [https://github.com/hyunwoongko/kochat/blob/master/kochat/model/entity/lstm.py](https://github.com/hyunwoongko/kochat/blob/master/kochat/model/entity/lstm.py)
 > 
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/entity2.png)
 
 KoChat 프로젝트의 LSTM 모델에 자체 제작한 명령어 엔티티(NER) 데이터셋을 학습하여 사용자의 명령어 문장별로 NER(개체명 인식) 태깅을 분류가능한 LSTM 모델을 학습 및 사용하였습니다.
 
@@ -91,3 +95,7 @@ KoChat 프로젝트에서 사용하는 데이터셋 처리 방식 및 학습모�
 ## 학습시 모델 설정 내용.
 
 임베딩, 인텐트 학습, 엔티티 학습 등에 사용한 학습 횟수 및 기타 설정은 kochat_config.py 파일 내에 기록되어 있습니다.
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/setti8ng.png)
+
+

@@ -49,7 +49,7 @@ Define Implementation Units of this project.
     
     ![Untitled](https://github.com/Gachon-USER/Project_Main/blob/main/img_data/main_2.png)
     
-    - 세부 구현 내용 : [https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot](https://github.com/Gachon-USER/Project_Main/wiki/AI-ChatBot)
+    - 세부 구현 내용 : [https://github.com/Gachon-USER/Gachon_USER_Project_Main/wiki/AI-ChatBot---Recommendation-System)
 
 ### Server
 

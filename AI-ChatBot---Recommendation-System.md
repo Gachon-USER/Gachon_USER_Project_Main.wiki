@@ -223,6 +223,10 @@ KoChat 프로젝트에서 사용하는 데이터셋 처리 방식 및 학습모�
 
 각 협업 필터링 및 컨텐츠 베이스 필터링 기법을 통한 추천 아이템 리스트에 접근하기 위해 Python Flask 및 Flask-RESTX 를 활용한 API 형태로 접근 및 사용.
 
-예시 :
+API 요청 예시 :
 
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/recommand.png)
 
+API 리턴 예시 :
+
+![Untitled](https://github.com/Gachon-USER/Gachon_USER_Project_Main/blob/main/img_data/recommand_result.png)

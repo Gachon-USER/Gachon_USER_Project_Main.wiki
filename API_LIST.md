@@ -29,34 +29,32 @@
 
 ## 식재료 리스트 관리(Using jpa)
 
-### 1)Entity
-
-데이터 베이스 구조에 맞추어 3개의 레시피 데이터 엔티티를 구성함
-
-**-food list(전체 레시피를 구성하는 용도)**
-
-![Untitled](https://user-images.githubusercontent.com/97214215/231840012-06e2953e-7507-4b3c-a22f-c0b88f697593.png)
-
-
--**recipe_ingredient(전체 레시피리스트에서 선택한 레시피의 재료정보를 가지고있는 엔티티)** 
-
-![Untitled 1](https://user-images.githubusercontent.com/97214215/231840565-20f56552-40fc-4af8-b011-e18291d6fbb8.png)
-
-
-
-id값,재료이름,재료의 양, 선택한 레시피의 id값을 담는 총 4개의 필드로 구성
-
-**-recipe_Cooking(전체 레시피리스트에서 선택한 레시피의 단계별 조리정보를 가지고있는 엔티티)** 
-
-![Untitled 2](https://user-images.githubusercontent.com/97214215/231840146-5a251238-f0e8-4b20-99c2-86b09fc48353.png)
-
-id값,해당조리단계에대한 설명,조리 단계 순서, 선택한 레시피의 id값을 담는 총 4개의 필드로 구성
-
-### 2) 쿼리 작성(Recipedetail을 예시로)
+### 1)쿼리(RecipeList을 예시로)
 
 - JPQL을 이용하여 id값을 입력 하면 해당하는 data들을 DB에서 retrieve 해줌
-    
+
 <img width="902" alt="%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-04-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3 06 04" src="https://user-images.githubusercontent.com/97214215/231841953-24bc7f48-fcfb-414c-acd7-061dfaa13b3e.png">
+
+### 2) API요청 예시
+-레시피 전체 리스트
+
+<img width="857" alt="스크린샷 2023-05-25 오후 2 33 58" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/4f58ebce-fa3f-41d4-a7a8-f82ae8f9dac9">
+
+<img width="765" alt="스크린샷 2023-05-25 오후 2 32 16" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/05c5a712-f803-4b64-a0b3-803e444cd4e7">
+
+-레시피 재료
+
+<img width="855" alt="스크린샷 2023-05-25 오후 2 35 40" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/197c67b5-8b2d-47a6-9508-7dc4cd38d905">
+
+<img width="819" alt="스크린샷 2023-05-25 오후 2 37 31" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/91f57d6c-e581-4061-a554-1e052b5c65eb">
+
+-레시피 순서
+
+<img width="852" alt="스크린샷 2023-05-25 오후 2 40 25" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/044a0f1f-96df-49d3-899c-8e6a10a90668">
+
+<img width="865" alt="스크린샷 2023-05-25 오후 2 40 40" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/e1cee116-87d3-436a-8c12-e1489ccbb447">
+
+
 
 ## 사용자 레시피를 등록 기능
 

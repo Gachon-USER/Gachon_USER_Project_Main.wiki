@@ -1,33 +1,30 @@
-# Java Spring API 구현
+# Java Spring API
 
 ## 로그인 및 회원가입 기능
 
--메인화면(로그인 화면으로 구성)
-<img width="500" alt="로그인화면" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/d12d4ba5-eb48-4a24-9446-ef01b5c36295">
+1. 회원가입란에 정보를 입력하고 회원가입을 실시& 파이어베이스 Authentication에 등록
 
--회원가입 
-<img width="500" alt="회원가입화면" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/41288754-6a68-49b3-9395-f0709dc95e39">
+<img width="1063" alt="238175978-b22f502b-e53f-450c-a581-c665805d02a6" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/0eed18da-e567-4675-add7-17b4e88169f3">
 
-1. 회원가입란에 정보를 입력하고 회원가입을 실시하면
 
-<img width="1063" alt="스크린샷 2023-05-14 오후 5 12 10" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/b22f502b-e53f-450c-a581-c665805d02a6">
+2.안드로이드 app 에서 그 정보들을 JSON 형태로 서버단에 보낸다
 
-2.파이어베이스 Authentication에 등록이 되고
 
-<img width="775" alt="스크린샷 2023-05-14 오후 5 34 47" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/ae8308d9-2786-4a0b-a26d-5ab41f3261fb">
+```json
+{"user_info":
+{
+            "UID":"example.com",
+            "email":"example@gmail.com",
+            "password":"123456",
+            "auth":"user"
+}
+}
+```
 
-3.안드로이드 app 에서 그 정보들을 JSON 형태로 서버단에 보낸다
 
-<img width="775" alt="스크린샷 2023-05-14 오후 5 34 47" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/ae8308d9-2786-4a0b-a26d-5ab41f3261fb">
+3. 서버에서는 그 정보를 받아 DB에 저장
 
-4. 서버에서는 그 정보를 받아 DB에 저장
-
-<img width="784" alt="스크린샷 2023-05-14 오후 5 37 13" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/4d9c2f18-1639-40ca-afa7-dde49abfed8e">
-
-5.DB에 저장됨
-
-<img width="734" alt="스크린샷 2023-05-14 오후 5 37 58" src="https://github.com/LEEJUNGHOOON/spring_server/assets/97214215/c5341cec-4903-4814-b07f-6b908b811c41">
-
+<img width="860" alt="스크린샷 2023-05-24 오후 7 08 29" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/d017538c-2f18-4299-bf08-01f1c41f86de">
 
 
 ## 식재료 리스트 관리(Using jpa)

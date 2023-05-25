@@ -65,7 +65,8 @@
 
 사용자가 위의 화면에서 레시피의 정보들을 입력하면 어플리케이션에서 json으로 변환된 정보들이 parameter로 Access Point [http://ec2-43-200-41-187.ap-northeast-2.compute.amazonaws.com:8080/](http://ec2-43-200-41-187.ap-northeast-2.compute.amazonaws.com:8080/)android/saveRecipe 로 post요청됨
 
-<img width="778" alt="%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-04-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9 07 12" src="https://user-images.githubusercontent.com/97214215/231841508-a70fcd94-1f98-49c7-a35a-dfcac283979a.png">
+<img width="1033" alt="스크린샷 2023-05-25 오후 3 22 30" src="https://github.com/Gachon-USER/Gachon_USER_Project_Main/assets/97214215/6023c6d0-d281-493d-9fb3-88c894c5d2a5">
+
 
 api서버로 넘겨져온 recipe정보들은 jpa인터페이스를 이용하여 데이터 베이스에저장
 

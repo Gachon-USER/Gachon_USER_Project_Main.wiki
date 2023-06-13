@@ -34,14 +34,9 @@
 
 ![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/Untitled%20(5).png)
 
-## Future work
 
-Future requirements.
 
-- 
-- 
-
-# 10/25 추가사항
+# 10/25 진행 사항
 
 현재 진행할 part는 두가지: 회원가입 database하고 기존 database를 show 하는 것
 
@@ -73,3 +68,14 @@ References: [https://chobikim.tistory.com/8](https://chobikim.tistory.com/8)
     [recommend_system_ex.zip](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/recommend_system_ex.zip)
     
     [add user.zip](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/add%20user.zip)
+
+
+
+# 12/20 ~ 2/28 관련 진행 사항
+
+
+![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/1.png)
+![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/2.png)
+
+
+다음과 같은 기초적인 ERD 구조를 구축함.

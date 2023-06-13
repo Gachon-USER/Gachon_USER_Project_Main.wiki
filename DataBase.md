@@ -79,3 +79,9 @@ References: [https://chobikim.tistory.com/8](https://chobikim.tistory.com/8)
 
 
 다음과 같은 기초적인 ERD 구조를 구축함.
+
+
+
+# 3/1 ~ 5/31 관련 진행 사항
+
+[조리식품](http://www.sdfi.co.kr/foodsafetykorea/list.asp?fs_id=COOKRCP01)

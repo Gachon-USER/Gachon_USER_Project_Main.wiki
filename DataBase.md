@@ -85,3 +85,13 @@ References: [https://chobikim.tistory.com/8](https://chobikim.tistory.com/8)
 # 3/1 ~ 5/31 관련 진행 사항
 
 [조리식품](http://www.sdfi.co.kr/foodsafetykorea/list.asp?fs_id=COOKRCP01)
+
+해당 하이퍼링크 주소에서 조리식품의 대량 정보를 가져온 다음,
+추천시스템과 우리가 구축한 ERD 시스템을 바탕으로 데이터베이스를 새롭게 가공함
+
+가공한 데이터베이스는 
+
+![Untitled](https://github.com/Gachon-USER/Recommendation_database/blob/main/other_file/897.PNG)
+
+
+다음과 같은 사진으로 나타내지며, 해당 데이터베이스에서 이미지가 없는 레시피 정보의 경우 따로 분리를 한 다음 처리 과정을 진행함.
